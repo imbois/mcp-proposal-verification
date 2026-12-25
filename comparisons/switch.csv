@@ -1,0 +1,6 @@
+fault,n,reuse_ok,combo_ok,gained,lost,reuse_calls,combo_calls,fewer,equal,more,both_ok_saved,both_stop_saved,changed_saved
+clean,1728,1591,1591,0,0,6329,6024,137,1591,0,0,305,0
+primary,1728,1521,1521,0,0,8898,8579,145,1583,0,0,319,0
+middle,1728,1521,1535,14,0,8820,7891,721,993,14,529,414,-14
+both,1728,0,0,0,0,7347,7031,142,1586,0,0,316,0
+all,6912,4633,4647,14,0,31394,29525,1145,5753,14,529,1354,-14

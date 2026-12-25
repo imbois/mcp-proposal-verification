@@ -17,7 +17,11 @@ def main():
         if hashlib.sha256((root / relpath).read_bytes()).hexdigest() != digest:
             raise SystemExit("Checksum mismatch: " + relpath)
     env = dict(os.environ, PYTHONUTF8="1")
-    for argv in (["v5/verify.py"], ["check_proposition.py", "--small"]):
+    for argv in (
+        ["v5/verify.py"],
+        ["check_proposition.py", "--small"],
+        ["comparisons/compare.py"],
+    ):
         subprocess.run([sys.executable, "-B", *argv], cwd=root, env=env, check=True)
     print("All release checks passed.")
 
