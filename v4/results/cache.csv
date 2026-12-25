@@ -1,0 +1,9 @@
+budget,method,ok,calls,different_write_from_reuse,different_calls_from_reuse
+wide,target,192,1262,0,68
+wide,batch,192,1144,0,62
+wide,item,192,1082,0,0
+wide,reuse,192,1082,0,0
+tight,target,122,890,30,30
+tight,batch,122,890,30,30
+tight,item,152,920,0,0
+tight,reuse,152,920,0,0
